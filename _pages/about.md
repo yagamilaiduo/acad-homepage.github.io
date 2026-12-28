@@ -17,7 +17,7 @@ Email: [jzheng@nwu.edu.cn](mailto:jzheng@nwu.edu.cn)
 郑杰，博士，西北大学教授（中国西安），西北大学“青年学术英才支持计划”入选者。西安电子科技大学综合业务网理论及关键技术国家重点实验室博士毕业，CCF网络与数据通信专委会委员。
 {: lang="zh-CN"}
 
-# 📝 Publications {#-publications}
+<h1 id="-publications">📝 Publications</h1>
 
 <div class="pub-list" markdown="1">
 
@@ -27,6 +27,6 @@ C. Ye, **J. Zheng**, B. Cui, T. Feng, and J. Ren, “[Constraint-Aware Federated
 
 </div>
 
-# 🎖 Honors and Awards {#-honors-and-awards}
+<h1 id="-honors-and-awards">🎖 Honors and Awards</h1>
 
-# 🛠 Services {#-services}
+<h1 id="-services">🛠 Services</h1>

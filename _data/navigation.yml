@@ -1,12 +1,6 @@
-# main links links
-# Relative anchors: this test is served as a project site (/acad-homepage.github.io/),
-# so links must not start with "/".
 main:
   - title: "About Me"
     url: "#about-me"
-
-  - title: "News"
-    url: "#-news"
 
   - title: "Publications"
     url: "#-publications"

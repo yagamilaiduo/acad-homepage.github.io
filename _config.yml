@@ -6,14 +6,13 @@
 # `jekyll serve`. If you change this file, please restart the server process.
 
 # Site Settings
-title                    : "Linglong Dai (戴凌龙)"
-description              : "Professor at the Department of Electronic Engineering, Tsinghua University. Research areas: massive MIMO, reconfigurable intelligent surface (RIS), wireless AI, near-field communications, and electromagnetic information theory."
+title                    : "Jie Zheng (郑杰)"
+description              : "Jie Zheng, Ph.D., Professor at Northwest University, China."
 repository               : "yagamilaiduo/acad-homepage.github.io"
 # Project-site test (https://yagamilaiduo.github.io/acad-homepage.github.io/).
 # Remove url/baseurl when this is deployed as a user site (USERNAME.github.io).
 url                      : "https://yagamilaiduo.github.io"
 baseurl                  : "/acad-homepage.github.io"
-google_scholar_stats_use_cdn : true
 
 # google analytics
 google_analytics_id      :  # get google_analytics_id from https://analytics.google.com/analytics/
@@ -25,42 +24,8 @@ baidu_site_verification  :  # get baidu_site_verification from https://ziyuan.ba
 
 # Site Author
 author:
-  name             : "Linglong Dai (戴凌龙)"
-  avatar           : "images/android-chrome-512x512.png"
-  bio              : "Professor, IEEE Fellow"
-  location         : "Beijing, China"
-  employer         : "Tsinghua University"
-  pubmed           : 
-  googlescholar    : "https://scholar.google.com/citations?user=OTFnifoAAAAJ"
-  email            : "daill@tsinghua.edu.cn"
-  researchgate     :  # e.g., "https://www.researchgate.net/profile/yourprofile"
-  uri              :
-  bitbucket        :
-  codepen          :
-  dribbble         :
-  flickr           :
-  facebook         :
-  foursquare       :
-  github           : # e.g., "github username"
-  google_plus      :
-  keybase          :
-  instagram        :
-  impactstory      : # e.g., "https://profiles.impactstory.org/u/xxxx-xxxx-xxxx-xxxx"
-  lastfm           :
-  linkedin         : # e.g., "linkedin username"
-  dblp             : "http://dblp.uni-trier.de/pers/hd/d/Dai:Linglong"
-  orcid            : # e.g., "https://orcid.org/xxxx"
-  pinterest        :
-  soundcloud       :
-  stackoverflow    : # http://stackoverflow.com/users/123456/username
-  steam            :
-  tumblr           :
-  twitter          : 
-  vine             :
-  weibo            :
-  xing             :
-  youtube          :
-  wikipedia        :
+  name: "Jie Zheng (郑杰)"
+  bio: "Ph.D., Professor"
 
 
 # Reading Files
